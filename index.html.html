@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Teddy Bear New Year Surprise</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(rgba(230, 230, 250, 0.9), rgba(255, 240, 245, 0.9)), 
+                        url('https://i.pinimg.com/736x/e7/5a/3b/e75a3bcef67d77bdbd59a6a1d9f7d0b4.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #5a5a8a;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(147, 112, 219, 0.2);
+            border: 3px solid #e6e6fa;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative floral border */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23e6e6fa' fill-opacity='0.3' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.3;
+            z-index: -1;
+        }
+
+        .header {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed #d8bfd8;
+        }
+
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 3.5rem;
+            color: #9370db;
+            text-shadow: 2px 2px 0 #e6e6fa;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            background: linear-gradient(45deg, #9370db, #dda0dd);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.4rem;
+            color: #ba55d3;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .instruction {
+            font-size: 1.1rem;
+            color: #8888cc;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 15px 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(147, 112, 219, 0.15);
+            border: 1px solid #e6e6fa;
+        }
+
+        /* Teddy Bear Area */
+        .teddy-area {
+            position: relative;
+            min-height: 500px;
+            margin: 30px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Initial Teddy */
+        .initial-teddy {
+            cursor: pointer;
+            transition: all 0.4s ease;
+            padding: 20px;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 10px 25px rgba(147, 112, 219, 0.2);
+        }
+
+        .initial-teddy:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 15px 30px rgba(147, 112, 219, 0.3);
+        }
+
+        .initial-teddy:active {
+            transform: scale(0.98);
+        }
+
+        .teddy-img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            border: 5px solid #e6e6fa;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .teddy-label {
+            font-family: 'Comic Neue', cursive;
+            font-size: 1.8rem;
+            color: #9370db;
+            margin-top: 10px;
+            font-weight: bold;
+            padding: 8px 20px;
+            background: linear-gradient(to right, #e6e6fa, #f8f8ff);
+            border-radius: 50px;
+            display: inline-block;
+            box-shadow: 0 4px 8px rgba(147, 112, 219, 0.2);
+        }
+
+        /* Two Teddies Screen */
+        .two-teddies {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .two-teddies-title {
+            font-family: 'Comic Neue', cursive;
+            font-size: 2.5rem;
+            color: #9370db;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 0 #e6e6fa;
+            padding: 10px 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            border: 2px dashed #d8bfd8;
+        }
+
+        .teddy-pair {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .teddy-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(147, 112, 219, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .teddy-wrapper:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(147, 112, 219, 0.3);
+        }
+
+        .two-teddies-img {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            border: 5px solid #e6e6fa;
+        }
+
+        .yes-no-buttons {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 16px 45px;
+            font-size: 1.8rem;
+            font-family: 'Fredoka One', cursive;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn:hover::after {
+            left: 100%;
+        }
+
+        .btn-yes {
+            background: linear-gradient(to right, #98fb98, #90ee90);
+            color: #2e8b57;
+            border: 3px solid #32cd32;
+        }
+
+        .btn-yes:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(152, 251, 152, 0.4);
+        }
+
+        .btn-no {
+            background: linear-gradient(to right, #ffb6c1, #ff8fab);
+            color: #c71585;
+            border: 3px solid #db7093;
+        }
+
+        .btn-no:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(255, 182, 193, 0.4);
+        }
+
+        /* Sad Teddy Screen */
+        .sad-screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .sad-title {
+            font-family: 'Comic Neue', cursive;
+            font-size: 2.8rem;
+            color: #db7093;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 0 #ffe4e1;
+            padding: 10px 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            border: 2px dashed #ffb6c1;
+        }
+
+        .crying-teddy {
+            position: relative;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(219, 112, 147, 0.2);
+        }
+
+        .sad-teddy-img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+            border-radius: 20px;
+            border: 5px solid #ffb6c1;
+            filter: grayscale(20%);
+        }
+
+        .sad-message {
+            font-size: 1.8rem;
+            color: #5a5a8a;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 25px 30px;
+            border-radius: 20px;
+            max-width: 700px;
+            margin: 30px 0;
+            box-shadow: 0 10px 20px rgba(147, 112, 219, 0.2);
+            line-height: 1.6;
+            border: 2px solid #ffb6c1;
+        }
+
+        .sad-message span {
+            color: #db7093;
+            font-weight: bold;
+            font-size: 2rem;
+        }
+
+        .tear {
+            position: absolute;
+            width: 12px;
+            height: 25px;
+            background: linear-gradient(to bottom, #87ceeb, #4682b4);
+            border-radius: 50%;
+            animation: cry 1.5s infinite;
+        }
+
+        .tear-1 {
+            top: 80px;
+            left: 100px;
+        }
+
+        .tear-2 {
+            top: 85px;
+            right: 100px;
+            animation-delay: 0.5s;
+        }
+
+        .tear-3 {
+            top: 100px;
+            left: 95px;
+            animation-delay: 0.2s;
+        }
+
+        .tear-4 {
+            top: 105px;
+            right: 95px;
+            animation-delay: 0.7s;
+        }
+
+        @keyframes cry {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(40px) scale(0.5); opacity: 0; }
+        }
+
+        .return-btn {
+            background: linear-gradient(to right, #9370db, #ba55d3);
+            color: white;
+            padding: 16px 45px;
+            font-size: 1.5rem;
+            margin-top: 30px;
+            border: 3px solid #8a2be2;
+        }
+
+        .return-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(147, 112, 219, 0.4);
+        }
+
+        /* Three Bears Screen */
+        .three-bears {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .three-bears-title {
+            font-family: 'Comic Neue', cursive;
+            font-size: 2.8rem;
+            color: #9370db;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 0 #e6e6fa;
+            padding: 10px 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            border: 2px dashed #d8bfd8;
+        }
+
+        .three-bears-subtitle {
+            font-size: 1.4rem;
+            color: #ba55d3;
+            margin-bottom: 30px;
+            max-width: 700px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+        }
+
+        .three-bears-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .bear-option {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(147, 112, 219, 0.2);
+        }
+
+        .bear-option:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(147, 112, 219, 0.3);
+        }
+
+        .bear-img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            border: 5px solid #e6e6fa;
+        }
+
+        .bear-name {
+            font-family: 'Comic Neue', cursive;
+            font-size: 1.8rem;
+            color: #9370db;
+            margin-top: 10px;
+            font-weight: bold;
+            padding: 8px 20px;
+            background: linear-gradient(to right, #e6e6fa, #f8f8ff);
+            border-radius: 50px;
+            display: inline-block;
+        }
+
+        /* Aesthetic Vintage Border Screen */
+        .vintage-screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .vintage-frame {
+            width: 90%;
+            max-width: 800px;
+            padding: 40px;
+            background-color: #f9f3e9;
+            border: 25px solid #e8d0a9;
+            border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M0,0 L100,0 L100,100 L0,100 Z' fill='none' stroke='%23d4af37' stroke-width='10' stroke-dasharray='15,10,5,10'/%3E%3C/svg%3E") 40 stretch;
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.4);
+            position: relative;
+            margin: 30px 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d4af37' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .vintage-frame:before {
+            content: "";
+            position: absolute;
+            top: -30px;
+            left: -30px;
+            right: -30px;
+            bottom: -30px;
+            background: linear-gradient(45deg, transparent 30%, rgba(212, 175, 55, 0.1) 50%, transparent 70%);
+            z-index: -1;
+        }
+
+        .vintage-title {
+            font-family: 'Fredoka One', cursive;
+            font-size: 3.8rem;
+            color: #d4af37;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 0 #f4e4b3;
+        }
+
+        .vintage-message {
+            font-size: 2.2rem;
+            color: #8b7355;
+            margin-bottom: 40px;
+            font-style: italic;
+            font-family: 'Georgia', serif;
+        }
+
+        .vintage-image {
+            width: 100%;
+            max-width: 500px;
+            height: 350px;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            margin: 0 auto 40px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: #8b7355;
+            box-shadow: inset 0 0 30px rgba(139, 115, 85, 0.3);
+            border: 5px solid #d4af37;
+            overflow: hidden;
+        }
+
+        .vintage-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Memory Roll Video Screen */
+        .memory-screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .memory-title {
+            font-family: 'Comic Neue', cursive;
+            font-size: 2.8rem;
+            color: #9370db;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 0 #e6e6fa;
+            padding: 10px 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            border: 2px dashed #d8bfd8;
+        }
+
+        .video-container {
+            width: 90%;
+            max-width: 800px;
+            height: 500px;
+            background: linear-gradient(135deg, #9370db 0%, #ba55d3 100%);
+            border-radius: 25px;
+            margin: 30px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 25px 50px rgba(147, 112, 219, 0.4);
+            position: relative;
+            overflow: hidden;
+            border: 8px solid #8a2be2;
+        }
+
+        .video-screen {
+            width: 90%;
+            height: 75%;
+            background-color: #000;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .video-screen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .memory-strip {
+            display: flex;
+            width: 100%;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .memory-photo {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .memory-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Confetti Screen */
+        .confetti-screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            min-height: 600px;
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .confetti-title {
+            font-family: 'Fredoka One', cursive;
+            font-size: 4.5rem;
+            color: #9370db;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 0 #e6e6fa;
+            z-index: 10;
+            background: linear-gradient(45deg, #9370db, #ba55d3, #ff69b4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            padding: 10px 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+        }
+
+        .confetti-message {
+            font-size: 2.8rem;
+            color: #ba55d3;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 25px 40px;
+            border-radius: 25px;
+            margin: 20px 0;
+            z-index: 10;
+            text-align: center;
+            max-width: 800px;
+            border: 3px solid #e6e6fa;
+            box-shadow: 0 10px 25px rgba(147, 112, 219, 0.3);
+        }
+
+        .confetti-bear {
+            z-index: 10;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(147, 112, 219, 0.3);
+        }
+
+        .confetti-bear-img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+            border-radius: 20px;
+            border: 5px solid #9370db;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            animation: fall linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Back button */
+        .back-btn {
+            background: linear-gradient(to right, #ffb6c1, #ff8fab);
+            color: white;
+            padding: 14px 35px;
+            font-size: 1.3rem;
+            margin-top: 30px;
+            border: 3px solid #db7093;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(255, 182, 193, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 50px;
+            font-size: 1.1rem;
+            color: #9370db;
+            padding: 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            width: 100%;
+            max-width: 800px;
+            border: 2px solid #e6e6fa;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .teddy-pair, .three-bears-container {
+                gap: 20px;
+            }
+            
+            .btn {
+                padding: 14px 30px;
+                font-size: 1.5rem;
+            }
+            
+            .confetti-title {
+                font-size: 3rem;
+            }
+            
+            .confetti-message {
+                font-size: 2rem;
+                padding: 20px;
+            }
+            
+            .teddy-img, .two-teddies-img, .sad-teddy-img, .bear-img, .confetti-bear-img {
+                width: 180px;
+                height: 180px;
+            }
+            
+            .video-container {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧸 Teddy Bear New Year Surprise 🧸</h1>
+            <p class="subtitle">Click on the teddy bear to begin your magical New Year adventure!</p>
+            <p class="instruction">Follow the cute teddies through a journey filled with surprises, beautiful memories, and festive celebration!</p>
+        </div>
+
+        <!-- Initial Teddy -->
+        <div class="teddy-area">
+            <div class="initial-teddy" id="initialTeddy">
+                <img src="https://i.pinimg.com/736x/ea/30/85/ea3085b42ea2d7efca5a7d34e411fc81.jpg" alt="Cute Teddy" class="teddy-img">
+                <p class="teddy-label">Click me! 🐻</p>
+            </div>
+        </div>
+
+        <!-- Two Teddies Screen -->
+        <div class="two-teddies" id="twoTeddiesScreen">
+            <h2 class="two-teddies-title">Two Adorable Teddies! 🧸🧸</h2>
+            <div class="teddy-pair">
+                <div class="teddy-wrapper">
+                    <img src="https://i.pinimg.com/736x/ea/30/85/ea3085b42ea2d7efca5a7d34e411fc81.jpg" alt="First Teddy" class="two-teddies-img">
+                    <p class="teddy-label">Teddy Friend 1</p>
+                </div>
+                
+                <div class="teddy-wrapper">
+                    <img src="https://i.pinimg.com/736x/15/04/5a/15045a5a30c5a0928129d32ee5165b4e.jpg" alt="Second Teddy" class="two-teddies-img">
+                    <p class="teddy-label">Teddy Friend 2</p>
+                </div>
+            </div>
+            
+            <p class="subtitle" style="margin-bottom: 30px; font-size: 1.6rem;">Will you celebrate New Year with us?</p>
+            <div class="yes-no-buttons">
+                <button class="btn btn-yes" id="yesBtn">YES! 🎉🎊</button>
+                <button class="btn btn-no" id="noBtn">NO 😔</button>
+            </div>
+        </div>
+
+        <!-- Sad Teddy Screen -->
+        <div class="sad-screen" id="sadScreen">
+            <h2 class="sad-title">Oh no! The Teddy is Sad! 😢💔</h2>
+            
+            <div class="crying-teddy">
+                <img src="https://i.pinimg.com/736x/ea/30/85/ea3085b42ea2d7efca5a7d34e411fc81.jpg" alt="Sad Teddy" class="sad-teddy-img">
+                
+                <!-- Tears -->
+                <div class="tear tear-1"></div>
+                <div class="tear tear-2"></div>
+                <div class="tear tear-3"></div>
+                <div class="tear tear-4"></div>
+            </div>
+            
+            <div class="sad-message">
+                <span>"Why did you click NO? 😭 I am so sad... Bugu Bugu..."</span><br><br>
+                The teddy bears are crying because they wanted to celebrate New Year with you! 
+                They had so many surprises planned! Let's try again and make a happier choice!
+            </div>
+            
+            <button class="btn return-btn" id="returnBtn">Go Back & Choose YES 🐻💖</button>
+        </div>
+
+        <!-- Three Bears Screen -->
+        <div class="three-bears" id="threeBearsScreen">
+            <h2 class="three-bears-title">Yay! Three Celebration Bears! 🎊🎉🎇</h2>
+            <p class="three-bears-subtitle">Click on a bear to reveal a special New Year surprise!</p>
+            
+            <div class="three-bears-container">
+                <div class="bear-option" id="bear1">
+                    <img src="https://i.pinimg.com/736x/ea/30/85/ea3085b42ea2d7efca5a7d34e411fc81.jpg" alt="Vintage Bear" class="bear-img">
+                    <p class="bear-name">Vintage Bear 📜</p>
+                </div>
+                
+                <div class="bear-option" id="bear2">
+                    <img src="https://i.pinimg.com/736x/15/04/5a/15045a5a30c5a0928129d32ee5165b4e.jpg" alt="Memory Bear" class="bear-img">
+                    <p class="bear-name">Memory Bear 🎬</p>
+                </div>
+                
+                <div class="bear-option" id="bear3">
+                    <img src="https://i.pinimg.com/736x/8e/30/15/8e30156d43c71838d5d8e51d80c72e91.jpg" alt="Confetti Bear" class="bear-img">
+                    <p class="bear-name">Confetti Bear 🎊</p>
+                </div>
+            </div>
+            
+            <button class="btn back-btn" id="backToTwoBtn">Back to Two Teddies</button>
+        </div>
+
+        <!-- Vintage Border Screen -->
+        <div class="vintage-screen" id="vintageScreen">
+            <div class="vintage-frame">
+                <h2 class="vintage-title">Happy New Year 2026! 🎇✨</h2>
+                <p class="vintage-message">Wishing you a year filled with boundless joy, endless love, and beautiful moments that become cherished memories!</p>
+                
+                <div class="vintage-image">
+                    <div style="text-align: center; padding: 20px;">
+                        <i class="fas fa-camera-retro" style="font-size: 4rem; color: #d4af37; margin-bottom: 20px;"></i>
+                        <p style="font-size: 2rem; color: #8b7355;">Your Special Moment</p>
+                        <p style="font-size: 1.2rem; margin-top: 15px; color: #a0522d;">This is where your favorite memory would go!</p>
+                    </div>
+                </div>
+                
+                <p style="font-size: 1.8rem; color: #8b7355; font-style: italic; font-family: 'Georgia', serif;">
+                    "Each new year is a blank canvas waiting for the masterpiece of your story."
+                </p>
+            </div>
+            
+            <button class="btn back-btn" id="backToThreeBtn1">Back to Three Bears</button>
+        </div>
+
+        <!-- Memory Roll Video Screen -->
+        <div class="memory-screen" id="memoryScreen">
+            <h2 class="memory-title">2025 Memory Roll 🎬📽️</h2>
+            <p class="subtitle" style="font-size: 1.6rem;">Relive the beautiful moments and memories of the past year!</p>
+            
+            <div class="video-container">
+                <div class="video-screen">
+                    <i class="fas fa-play-circle" style="font-size: 5rem; margin-bottom: 20px; color: #9370db;"></i>
+                    <p style="font-size: 1.8rem;">Your 2025 Highlights Video</p>
+                    <p style="font-size: 1.2rem; margin-top: 10px; color: #d8bfd8;">A beautiful compilation of your best moments</p>
+                </div>
+                
+                <div class="memory-strip">
+                    <div class="memory-photo">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg, #f093fb 0%, #f5576c 100%);display:flex;align-items:center;justify-content:center;color:white;">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="memory-photo">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);display:flex;align-items:center;justify-content:center;color:white;">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="memory-photo">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);display:flex;align-items:center;justify-content:center;color:white;">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                    </div>
+                    <div class="memory-photo">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg, #fa709a 0%, #fee140 100%);display:flex;align-items:center;justify-content:center;color:white;">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                    </div>
+                    <div class="memory-photo">
+                        <div style="width:100%;height:100%;background:linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);display:flex;align-items:center;justify-content:center;color:white;">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <p style="color: white; margin-top: 15px; font-size: 1.4rem;">Press play to watch your amazing year in review!</p>
+            </div>
+            
+            <button class="btn back-btn" id="backToThreeBtn2">Back to Three Bears</button>
+        </div>
+
+        <!-- Confetti Screen -->
+        <div class="confetti-screen" id="confettiScreen">
+            <h2 class="confetti-title">Happy New Year! 🎊🎉✨</h2>
+            <div class="confetti-message">Wishing you a spectacular year ahead filled with joy, success, and wonderful surprises!</div>
+            
+            <div class="confetti-bear">
+                <img src="https://i.pinimg.com/736x/8e/30/15/8e30156d43c71838d5d8e51d80c72e91.jpg" alt="Confetti Bear" class="confetti-bear-img">
+            </div>
+            
+            <div class="confetti-message" style="font-size: 2.5rem; color: #ff69b4;">
+                Let's make 2026 the most amazing year yet! ✨💫🌟
+            </div>
+            
+            <button class="btn back-btn" id="backToThreeBtn3">Back to Three Bears</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Made with 💜 by Cute Teddy Bears | Wishing you a magical Happy New Year 2026! 🎉🧸✨</p>
+    </div>
+
+    <script>
+        // Get all screen elements
+        const initialTeddy = document.getElementById('initialTeddy');
+        const twoTeddiesScreen = document.getElementById('twoTeddiesScreen');
+        const sadScreen = document.getElementById('sadScreen');
+        const threeBearsScreen = document.getElementById('threeBearsScreen');
+        const vintageScreen = document.getElementById('vintageScreen');
+        const memoryScreen = document.getElementById('memoryScreen');
+        const confettiScreen = document.getElementById('confettiScreen');
+        
+        // Get all button elements
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const returnBtn = document.getElementById('returnBtn');
+        const backToTwoBtn = document.getElementById('backToTwoBtn');
+        const bear1 = document.getElementById('bear1');
+        const bear2 = document.getElementById('bear2');
+        const bear3 = document.getElementById('bear3');
+        const backToThreeBtn1 = document.getElementById('backToThreeBtn1');
+        const backToThreeBtn2 = document.getElementById('backToThreeBtn2');
+        const backToThreeBtn3 = document.getElementById('backToThreeBtn3');
+        
+        // Click initial teddy to show two teddies
+        initialTeddy.addEventListener('click', function() {
+            initialTeddy.style.display = 'none';
+            twoTeddiesScreen.style.display = 'flex';
+        });
+        
+        // Click YES button to show three bears
+        yesBtn.addEventListener('click', function() {
+            twoTeddiesScreen.style.display = 'none';
+            threeBearsScreen.style.display = 'flex';
+        });
+        
+        // Click NO button to show sad teddy
+        noBtn.addEventListener('click', function() {
+            twoTeddiesScreen.style.display = 'none';
+            sadScreen.style.display = 'flex';
+        });
+        
+        // Click return button to go back to two teddies
+        returnBtn.addEventListener('click', function() {
+            sadScreen.style.display = 'none';
+            twoTeddiesScreen.style.display = 'flex';
+        });
+        
+        // Click back to two button from three bears
+        backToTwoBtn.addEventListener('click', function() {
+            threeBearsScreen.style.display = 'none';
+            twoTeddiesScreen.style.display = 'flex';
+        });
+        
+        // Click bear 1 to show vintage screen
+        bear1.addEventListener('click', function() {
+            threeBearsScreen.style.display = 'none';
+            vintageScreen.style.display = 'flex';
+        });
+        
+        // Click bear 2 to show memory screen
+        bear2.addEventListener('click', function() {
+            threeBearsScreen.style.display = 'none';
+            memoryScreen.style.display = 'flex';
+        });
+        
+        // Click bear 3 to show confetti screen
+        bear3.addEventListener('click', function() {
+            threeBearsScreen.style.display = 'none';
+            confettiScreen.style.display = 'flex';
+            createConfetti();
+        });
+        
+        // Back buttons from individual bear screens
+        backToThreeBtn1.addEventListener('click', function() {
+            vintageScreen.style.display = 'none';
+            threeBearsScreen.style.display = 'flex';
+        });
+        
+        backToThreeBtn2.addEventListener('click', function() {
+            memoryScreen.style.display = 'none';
+            threeBearsScreen.style.display = 'flex';
+        });
+        
+        backToThreeBtn3.addEventListener('click', function() {
+            confettiScreen.style.display = 'none';
+            threeBearsScreen.style.display = 'flex';
+        });
+        
+        // Create confetti effect
+        function createConfetti() {
+            const colors = ['#9370db', '#ba55d3', '#ff69b4', '#98fb98', '#ffd700', '#87ceeb', '#ffb6c1'];
+            const confettiScreenElement = document.getElementById('confettiScreen');
+            
+            // Clear any existing confetti
+            const existingConfetti = document.querySelectorAll('.confetti');
+            existingConfetti.forEach(confetti => confetti.remove());
+            
+            // Create new confetti
+            for (let i = 0; i < 200; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.width = Math.random() * 20 + 10 + 'px';
+                confetti.style.height = Math.random() * 20 + 10 + 'px';
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0%';
+                confetti.style.animationDuration = Math.random() * 3 + 2 + 's';
+                confetti.style.animationDelay = Math.random() * 2 + 's';
+                confettiScreenElement.appendChild(confetti);
+            }
+        }
+        
+        // Initialize confetti when page loads (for when confetti screen is shown)
+        window.addEventListener('load', function() {
+            console.log("Teddy Bear New Year Surprise Website Loaded! 🧸🎉");
+            
+            // Add some cute floating flowers in the background
+            const container = document.querySelector('.container');
+            for (let i = 0; i < 10; i++) {
+                const flower = document.createElement('div');
+                flower.style.position = 'absolute';
+                flower.style.zIndex = '-1';
+                flower.style.opacity = '0.3';
+                flower.style.fontSize = Math.random() * 20 + 15 + 'px';
+                flower.style.color = ['#9370db', '#ba55d3', '#d8bfd8'][Math.floor(Math.random() * 3)];
+                flower.style.top = Math.random() * 100 + '%';
+                flower.style.left = Math.random() * 100 + '%';
+                flower.innerHTML = '❀';
+                container.appendChild(flower);
+            }
+        });
+    </script>
+</body>
+</html>
